@@ -2,26 +2,24 @@
 layout: about
 title: about
 permalink: /
-subtitle: Bioinformatics Researcher | Data Scientist
-
+subtitle: Assistant Professor of Data Science · State University of Bangladesh
 profile:
   align: right
   image: ringku_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-#    <p>555 your office number</p>
-#    <p>123 your address street</p>
-#    <p>Your City, State 12345</p>
-
-news: false # includes a list of news items
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+  image_circular: false
+social: true
 ---
 
-I am a Research and Teaching Associate (Remote) with Prof. [Liu Fan’s](https://fun-gene.github.io) group at [Naif Arab University for Security Sciences](https://nauss.edu.sa/en-us/Pages/default.aspx), Riyadh, focusing on DNA-based facial recognition, forensic genetics, and developing advanced course materials.
+I’m an [Assistant Professor](https://sub.ac.bd/faculty/435) in the Department of Computer Science and Engineering, School of Science and Technology, at the State University of Bangladesh in Dhaka. I teach [data science, machine learning and bioinformatics](/blog/).
 
-I earned my PhD in Bioinformatics from the National Genomics Data Center, [Beijing Institute of Genomics](http://english.big.cas.cn/), [CAS](https://english.cas.cn/), under Prof. [Zhang Zhang](https://ngdc.cncb.ac.cn/people/zhang-zhang). My research centered on statistical modeling of toxicogenomics data, developing computational tools and machine learning algorithms for complex biological datasets.
+I study how drugs change gene expression. When hundreds of genes respond to a compound, which ones tell us the most about its effects? I develop statistical models and [R packages](/repositories/) to help researchers answer that question. My work also spans statistical genetics and forensic DNA phenotyping.
 
-Previously, I worked as a Research Assistant at the Bioinformatics Laboratory, Department of Statistics, [University of Rajshahi](https://www.ru.ac.bd/), Bangladesh, where I also completed my MSc and BSc in Statistics.
+I earned my PhD in Bioinformatics, specializing in Data Science, at the University of Chinese Academy of Sciences. I conducted my doctoral research at the National Genomics Data Center, Beijing Institute of Genomics, with support from the CAS–TWAS President’s Fellowship. I hold an MSc and a BSc in Statistics from the University of Rajshahi.
 
-During my leisure time, I enjoy programming, delving into advanced AI models, watching movies, and cricket matches. For further details about my career, experiences, and extracurricular activities, visit my [CV](https://ringku09.github.io/cv/).
+## Research highlights
+
+**[ToxAssay](https://doi.org/10.1093/bioinformatics/btaf561)** uses hierarchical models to identify potential biomarkers of drug-induced toxicity. We published the method in *Bioinformatics* in 2025.
+
+**[COMET](/projects/#comet)** is a method I’m developing to identify groups of compounds and genes that occur together in gene expression data and prioritize candidate targets within each group.
+
+[Publications](/publications/) · [Curriculum vitae](/cv/) · [ORCID](https://orcid.org/0000-0002-5468-6613)
