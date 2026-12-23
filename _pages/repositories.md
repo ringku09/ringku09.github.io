@@ -1,47 +1,21 @@
 ---
 layout: page
+title: software
 permalink: /repositories/
-title: code
-description: I am dedicated to open-sourcing my research to ensure reproducibility.
 nav: true
 nav_order: 4
 ---
 
-{% if site.data.repositories.github_users %}
+## R packages
 
-## GitHub users
+### [ToxAssay](https://github.com/ringku09/toxassay)
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
-</div>
+ToxAssay applies hierarchical statistical models to toxicogenomic data to identify potential biomarkers of drug-induced toxicity. The [Bioinformatics article](https://doi.org/10.1093/bioinformatics/btaf561) describes the method and its evaluation.
 
----
+### [ALVA](https://github.com/ringku09/alva)
 
-{% if site.repo_trophies.enabled %}
-{% for user in site.data.repositories.github_users %}
-{% if site.data.repositories.github_users.size > 1 %}
+ALVA uses changes in gene expression after compound exposure to prioritize candidate targets.
 
-  <h4>{{ user }}</h4>
-  {% endif %}
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% include repository/repo_trophies.liquid username=user %}
-  </div>
+## Other repositories
 
----
-
-{% endfor %}
-{% endif %}
-{% endif %}
-
-{% if site.data.repositories.github_repos %}
-
-## GitHub Repositories
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
-  {% endfor %}
-</div>
-{% endif %}
+[WSML](https://github.com/ringku09/wsml) · [RSEL](https://github.com/ringku09/rsel) · [All public repositories](https://github.com/ringku09?tab=repositories)
